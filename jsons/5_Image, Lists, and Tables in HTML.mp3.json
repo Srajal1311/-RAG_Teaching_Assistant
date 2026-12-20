@@ -1,0 +1,4177 @@
+{
+    "chunks": [
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 0.0,
+            "end": 5.0,
+            "text": " In this video, we will see how images are made, lists are made in the HTML and tables are made."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 5.0,
+            "end": 9.0,
+            "text": " So, if you like the video, I know very few people like videos on YouTube."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 9.0,
+            "end": 15.0,
+            "text": " But if you do, thanks to you, I get the motivation to bring free courses like this because of your support."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 15.0,
+            "end": 20.0,
+            "text": " So, let's start the 5th video of Sigma Web Development course on the computer screen."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 20.0,
+            "end": 21.0,
+            "text": " Let's roll the intro."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 30.0,
+            "end": 33.0,
+            "text": " So, guys, I have come to my computer screen."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 33.0,
+            "end": 36.0,
+            "text": " First, I want to tell you to bookmark GetUp.com."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 36.0,
+            "end": 41.0,
+            "text": " In fact, bookmark this repository so that you get all the code."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 41.0,
+            "end": 44.0,
+            "text": " Second thing, click on the playlist and bookmark it."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 44.0,
+            "end": 47.0,
+            "text": " Click on the star and click on the save."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 47.0,
+            "end": 51.0,
+            "text": " Now, the first thing I will tell you is about the image."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 51.0,
+            "end": 52.0,
+            "text": " What is image in HTML?"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 52.0,
+            "end": 53.0,
+            "text": " So, what will we do here?"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 53.0,
+            "end": 55.0,
+            "text": " We will make a folder here."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 55.0,
+            "end": 59.0,
+            "text": " In the name of video 5, we will get a new folder and video 5."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 59.0,
+            "end": 61.0,
+            "text": " You know, I will try to open with code with this."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 61.0,
+            "end": 63.0,
+            "text": " I will make it very fast because I have already told you."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 63.0,
+            "end": 69.0,
+            "text": " But if you want to see this welcome page repeatedly, then click on the show welcome page and uncheck the start-up."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 69.0,
+            "end": 71.0,
+            "text": " And you will not get to see this again and again."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 71.0,
+            "end": 72.0,
+            "text": " But what are we doing?"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 72.0,
+            "end": 82.0,
+            "text": " We will make index.html, control, zoom in by mouse wheel, toggle the screencast mode so that you will know which button I am pressing and why I am pressing."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 82.0,
+            "end": 85.0,
+            "text": " Now, I will put the exclamation mark and bring the image abbreviation here."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 85.0,
+            "end": 87.0,
+            "text": " And here, I will do the view word wrap."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 87.0,
+            "end": 88.0,
+            "text": " You have to work very hard."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 88.0,
+            "end": 92.0,
+            "text": " You can see that your word wrap is closed."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 92.0,
+            "end": 95.0,
+            "text": " So, what will happen here is that the horizontal scroll bar will not come."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 95.0,
+            "end": 96.0,
+            "text": " What will I do here?"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 96.0,
+            "end": 98.0,
+            "text": " I will write images here."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 98.0,
+            "end": 100.0,
+            "text": " First of all, I will write images here."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 100.0,
+            "end": 103.0,
+            "text": " And I will simply bring an image here."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 103.0,
+            "end": 105.0,
+            "text": " Now, you can bring images from the internet."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 105.0,
+            "end": 106.0,
+            "text": " I will write here."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 106.0,
+            "end": 107.0,
+            "text": " Let us bring images from here."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 107.0,
+            "end": 108.0,
+            "text": " Train key."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 108.0,
+            "end": 110.0,
+            "text": " Okay, train key images."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 110.0,
+            "end": 112.0,
+            "text": " Because we have run a lot of trains in this course."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 112.0,
+            "end": 114.0,
+            "text": " So, we will bring the train key images."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 114.0,
+            "end": 115.0,
+            "text": " Why will we bring the same image?"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 115.0,
+            "end": 116.0,
+            "text": " I will do the same images."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 116.0,
+            "end": 121.0,
+            "text": " And here, in the video number 5 folder, there is a CMS file in the Sigma Web Development course."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 121.0,
+            "end": 122.0,
+            "text": " In fact, I will do one thing."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 122.0,
+            "end": 123.0,
+            "text": " I will cancel it."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 123.0,
+            "end": 124.0,
+            "text": " I will take its snippet."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 124.0,
+            "end": 126.0,
+            "text": " Because this is a CMS extension."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 126.0,
+            "end": 127.0,
+            "text": " I will go to PNG."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 127.0,
+            "end": 130.0,
+            "text": " So, I have pressed Windows, Shift and S."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 130.0,
+            "end": 131.0,
+            "text": " It is a shortcut for Snipping."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 131.0,
+            "end": 135.0,
+            "text": " If you do not know, then you will know through Sigma Web Development course."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 135.0,
+            "end": 140.0,
+            "text": " You will know that if you press Windows, Shift and S, then your Snipping tool opens in Windows."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 140.0,
+            "end": 141.0,
+            "text": " No one should know this."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 141.0,
+            "end": 143.0,
+            "text": " Tell me in the comment section."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 143.0,
+            "end": 144.0,
+            "text": " Okay."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 144.0,
+            "end": 145.0,
+            "text": " Now, what will we do?"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 145.0,
+            "end": 147.0,
+            "text": " I had done Windows, Shift and S."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 147.0,
+            "end": 148.0,
+            "text": " Then, I got into talks."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 148.0,
+            "end": 150.0,
+            "text": " So, you click here and save it."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 150.0,
+            "end": 152.0,
+            "text": " The floppy description of the save here."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 152.0,
+            "end": 154.0,
+            "text": " You click here."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 154.0,
+            "end": 156.0,
+            "text": " And go to Downloads."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 156.0,
+            "end": 158.0,
+            "text": " Go to Sigma Web Development course."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 158.0,
+            "end": 160.0,
+            "text": " Save it in video number 5."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 160.0,
+            "end": 162.0,
+            "text": " Okay, saved it in image."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 162.0,
+            "end": 164.0,
+            "text": " Now, there is an IMG tag in HTML."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 164.0,
+            "end": 167.0,
+            "text": " The way you will put it, SRC and Alt are required attributes."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 167.0,
+            "end": 170.0,
+            "text": " In fact, you will not write Alt, but it is recommended."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 170.0,
+            "end": 172.0,
+            "text": " I will tell you what are these attributes."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 172.0,
+            "end": 175.0,
+            "text": " First, if you write in SRC, image.png."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 175.0,
+            "end": 176.0,
+            "text": " You can see this image here."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 176.0,
+            "end": 177.0,
+            "text": " So, image.png."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 177.0,
+            "end": 178.0,
+            "text": " And I will put it in Alt."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 178.0,
+            "end": 179.0,
+            "text": " Train Image."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 179.0,
+            "end": 180.0,
+            "text": " Okay."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 180.0,
+            "end": 183.0,
+            "text": " Now, if I show it to you by previewing it in the browser."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 183.0,
+            "end": 184.0,
+            "text": " See, it looks like this."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 184.0,
+            "end": 186.0,
+            "text": " This is our page and this is the image of the train."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 186.0,
+            "end": 188.0,
+            "text": " What happened by doing this?"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 188.0,
+            "end": 190.0,
+            "text": " Alt, what we wrote, where did it go?"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 190.0,
+            "end": 192.0,
+            "text": " You can say, I will tell you where it went."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 192.0,
+            "end": 193.0,
+            "text": " I put it in Alt."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 193.0,
+            "end": 196.0,
+            "text": " See, we did not show the thing in Alt."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 196.0,
+            "end": 199.0,
+            "text": " Suppose for some reason, the server cannot see any image."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 199.0,
+            "end": 200.0,
+            "text": " Okay, then what will happen?"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 200.0,
+            "end": 201.0,
+            "text": " Suppose I wrote image2 by mistake."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 201.0,
+            "end": 203.0,
+            "text": " Now, image.png is not here."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 203.0,
+            "end": 205.0,
+            "text": " So, what will be the error?"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 205.0,
+            "end": 206.0,
+            "text": " I will show you."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 206.0,
+            "end": 208.0,
+            "text": " So, here the Alt will be displayed."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 208.0,
+            "end": 211.0,
+            "text": " And this kind of error image will be displayed."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 211.0,
+            "end": 215.0,
+            "text": " Which will tell you that you have put the image correctly."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 215.0,
+            "end": 216.0,
+            "text": " You have done something wrong."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 216.0,
+            "end": 219.0,
+            "text": " Here, the server's URL is not there."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 219.0,
+            "end": 221.0,
+            "text": " Okay, these kind of things are shown."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 221.0,
+            "end": 222.0,
+            "text": " And there, Alt is shown."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 222.0,
+            "end": 225.0,
+            "text": " So, the user will know what is the purpose of this image."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 225.0,
+            "end": 227.0,
+            "text": " Okay, and if I come back here,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 227.0,
+            "end": 230.0,
+            "text": " you can put the Alt in the image like this."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 230.0,
+            "end": 232.0,
+            "text": " If I do not put it in Alt, then what will happen?"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 232.0,
+            "end": 234.0,
+            "text": " If I do not put it in Alt, then the Alt text will not come."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 234.0,
+            "end": 235.0,
+            "text": " Nothing will happen."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 235.0,
+            "end": 237.0,
+            "text": " So, you will not want that when your server has an error,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 237.0,
+            "end": 238.0,
+            "text": " then give this image as a user."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 238.0,
+            "end": 240.0,
+            "text": " You will want something like this."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 240.0,
+            "end": 241.0,
+            "text": " The scenario is like this."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 241.0,
+            "end": 242.0,
+            "text": " The user will see you like this."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 242.0,
+            "end": 244.0,
+            "text": " The train image is written like this."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 244.0,
+            "end": 246.0,
+            "text": " Okay, I hope you understood."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 246.0,
+            "end": 247.0,
+            "text": " So, the image is straightforward."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 247.0,
+            "end": 249.0,
+            "text": " There are two more attributes of this image."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 249.0,
+            "end": 250.0,
+            "text": " The two attributes are very important."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 250.0,
+            "end": 251.0,
+            "text": " One is the width."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 251.0,
+            "end": 252.0,
+            "text": " Which is width in pixels."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 252.0,
+            "end": 254.0,
+            "text": " If I do 23, width is equal to,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 254.0,
+            "end": 255.0,
+            "text": " then you can see."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 255.0,
+            "end": 257.0,
+            "text": " In fact, I will correct the image first."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 257.0,
+            "end": 258.0,
+            "text": " I wrote image 2 by mistake."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 258.0,
+            "end": 259.0,
+            "text": " Image.png is here."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 259.0,
+            "end": 260.0,
+            "text": " So, you can see here."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 260.0,
+            "end": 261.0,
+            "text": " I have taken 23 pixels."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 261.0,
+            "end": 262.0,
+            "text": " Which is very small."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 262.0,
+            "end": 264.0,
+            "text": " So, I will do 230 pixels."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 264.0,
+            "end": 266.0,
+            "text": " You do not need to write Px in this."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 266.0,
+            "end": 267.0,
+            "text": " When we write width in CSS,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 267.0,
+            "end": 270.0,
+            "text": " then we will see that we need to write Px."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 270.0,
+            "end": 271.0,
+            "text": " Here, we write only width is equal to"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 271.0,
+            "end": 273.0,
+            "text": " the number in double quotes."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 273.0,
+            "end": 274.0,
+            "text": " As you can see."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 274.0,
+            "end": 275.0,
+            "text": " Okay."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 275.0,
+            "end": 276.0,
+            "text": " So, if I bring this here,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 276.0,
+            "end": 278.0,
+            "text": " then you see that this is a small image."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 278.0,
+            "end": 280.0,
+            "text": " If I give it height,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 280.0,
+            "end": 281.0,
+            "text": " I mean, I give it height too."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 281.0,
+            "end": 283.0,
+            "text": " I said, if you keep the height of 230,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 283.0,
+            "end": 285.0,
+            "text": " then its aspect ratio will be reduced."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 285.0,
+            "end": 286.0,
+            "text": " So, it will become a little stretched."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 286.0,
+            "end": 288.0,
+            "text": " Because it has also made its width 230"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 288.0,
+            "end": 289.0,
+            "text": " and height 230."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 289.0,
+            "end": 290.0,
+            "text": " As you can see."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 290.0,
+            "end": 292.0,
+            "text": " If you want height 230"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 292.0,
+            "end": 294.0,
+            "text": " and width automatically adjusted,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 294.0,
+            "end": 295.0,
+            "text": " then you can use height attribute."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 295.0,
+            "end": 297.0,
+            "text": " Now, remove the width."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 297.0,
+            "end": 298.0,
+            "text": " So, the height of 230 will be fixed."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 298.0,
+            "end": 301.0,
+            "text": " And the width will be adjusted automatically."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 301.0,
+            "end": 302.0,
+            "text": " Now, look."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 302.0,
+            "end": 303.0,
+            "text": " The width has been adjusted automatically."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 303.0,
+            "end": 305.0,
+            "text": " And the height is taken."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 305.0,
+            "end": 306.0,
+            "text": " Now, what happens is that"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 306.0,
+            "end": 308.0,
+            "text": " through CSS,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 308.0,
+            "end": 309.0,
+            "text": " width and height can be adjusted."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 309.0,
+            "end": 310.0,
+            "text": " And in the CSS section,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 310.0,
+            "end": 313.0,
+            "text": " we will see that why this width and height should be set."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 313.0,
+            "end": 316.0,
+            "text": " We should always set one thing from width and height."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 316.0,
+            "end": 318.0,
+            "text": " Such that, when our page load is there,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 318.0,
+            "end": 320.0,
+            "text": " then the image of our page"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 320.0,
+            "end": 322.0,
+            "text": " will not come out completely."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 322.0,
+            "end": 324.0,
+            "text": " I will tell you in the coming videos."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 324.0,
+            "end": 325.0,
+            "text": " But, you can understand this now"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 325.0,
+            "end": 327.0,
+            "text": " that these width and height attributes."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 327.0,
+            "end": 329.0,
+            "text": " I have told many people that"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 329.0,
+            "end": 330.0,
+            "text": " they have heard that they have been deprecated."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 330.0,
+            "end": 331.0,
+            "text": " They should not use it now."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 331.0,
+            "end": 333.0,
+            "text": " But I say that they should use it for this purpose."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 333.0,
+            "end": 335.0,
+            "text": " Why should they do it?"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 335.0,
+            "end": 337.0,
+            "text": " I will tell you in the coming videos."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 337.0,
+            "end": 339.0,
+            "text": " Where I will tell you about the core web vitals and SEO."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 339.0,
+            "end": 341.0,
+            "text": " For now, you can understand that"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 341.0,
+            "end": 342.0,
+            "text": " width gives the image."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 342.0,
+            "end": 343.0,
+            "text": " Height gives the image."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 343.0,
+            "end": 344.0,
+            "text": " If someone has put one of them,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 344.0,
+            "end": 346.0,
+            "text": " then the other one automatically sets."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 346.0,
+            "end": 348.0,
+            "text": " And these values are in pixels."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 348.0,
+            "end": 350.0,
+            "text": " And you don't have to write px or pixel."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 350.0,
+            "end": 352.0,
+            "text": " You just have to write this number."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 352.0,
+            "end": 353.0,
+            "text": " And that's it."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 353.0,
+            "end": 354.0,
+            "text": " This is an attribute."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 354.0,
+            "end": 356.0,
+            "text": " Height and an SRC attribute."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 356.0,
+            "end": 357.0,
+            "text": " An alt attribute."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 357.0,
+            "end": 359.0,
+            "text": " You can also use the style attribute in this."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 359.0,
+            "end": 361.0,
+            "text": " In fact, you can use the style attribute"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 361.0,
+            "end": 363.0,
+            "text": " with almost all the tags."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 363.0,
+            "end": 364.0,
+            "text": " So, this was about the image."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 364.0,
+            "end": 366.0,
+            "text": " Now, we will talk about the tables in HTML."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 366.0,
+            "end": 369.0,
+            "text": " In HTML, the table tag is very useful."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 369.0,
+            "end": 371.0,
+            "text": " I will tell you what is the table tag."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 371.0,
+            "end": 374.0,
+            "text": " You get to see the table from table tag."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 374.0,
+            "end": 375.0,
+            "text": " Now, I will copy this table from here."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 375.0,
+            "end": 377.0,
+            "text": " And when I copy this table from here,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 377.0,
+            "end": 380.0,
+            "text": " then you will see that my page will look like this."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 380.0,
+            "end": 382.0,
+            "text": " So, this table of HTML."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 382.0,
+            "end": 384.0,
+            "text": " Where is my preview page?"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 384.0,
+            "end": 385.0,
+            "text": " Here it is."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 385.0,
+            "end": 387.0,
+            "text": " Look, name, Harry age 100."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 387.0,
+            "end": 389.0,
+            "text": " Now, if I put a lot of things here."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 389.0,
+            "end": 391.0,
+            "text": " Suppose I put something here."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 391.0,
+            "end": 393.0,
+            "text": " Suppose I put a name."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 393.0,
+            "end": 395.0,
+            "text": " And here I put"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 395.0,
+            "end": 396.0,
+            "text": " designation."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 396.0,
+            "end": 397.0,
+            "text": " Suppose Harry's designation."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 397.0,
+            "end": 398.0,
+            "text": " Suppose I put a programmer."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 398.0,
+            "end": 401.0,
+            "text": " And let me put something else."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 401.0,
+            "end": 403.0,
+            "text": " I will use the Alt Shift bottom arrow."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 403.0,
+            "end": 405.0,
+            "text": " I will use the Alt Shift bottom arrow."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 405.0,
+            "end": 407.0,
+            "text": " And here, I want to write"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 407.0,
+            "end": 410.0,
+            "text": " that favorite language."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 410.0,
+            "end": 411.0,
+            "text": " And I want to write here."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 411.0,
+            "end": 413.0,
+            "text": " Suppose JavaScript."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 413.0,
+            "end": 416.0,
+            "text": " And now, you see here that this table will be like this."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 416.0,
+            "end": 418.0,
+            "text": " Name, destination, favorite language."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 418.0,
+            "end": 420.0,
+            "text": " So, what is this?"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 420.0,
+            "end": 421.0,
+            "text": " How does it work?"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 421.0,
+            "end": 422.0,
+            "text": " Let me tell you."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 422.0,
+            "end": 424.0,
+            "text": " Here, look at the table tag we used."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 424.0,
+            "end": 425.0,
+            "text": " Table tag contains TR tag."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 425.0,
+            "end": 426.0,
+            "text": " Which is Table Row."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 426.0,
+            "end": 428.0,
+            "text": " What will come in this row?"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 428.0,
+            "end": 429.0,
+            "text": " You will get to see this."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 429.0,
+            "end": 432.0,
+            "text": " Now, if you want to use this as a table heading."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 432.0,
+            "end": 434.0,
+            "text": " You say, this is my table row."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 434.0,
+            "end": 435.0,
+            "text": " That is, this is row."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 435.0,
+            "end": 436.0,
+            "text": " This row."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 436.0,
+            "end": 439.0,
+            "text": " Name, destination, and your favorite language is written here."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 439.0,
+            "end": 440.0,
+            "text": " What will come in this row?"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 440.0,
+            "end": 441.0,
+            "text": " And what will come?"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 441.0,
+            "end": 442.0,
+            "text": " What will happen?"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 442.0,
+            "end": 444.0,
+            "text": " Here, you can see that it will be a heading."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 444.0,
+            "end": 445.0,
+            "text": " So, I will use TH."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 445.0,
+            "end": 447.0,
+            "text": " TH means Table Heading."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 447.0,
+            "end": 448.0,
+            "text": " And we will write that only once."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 448.0,
+            "end": 449.0,
+            "text": " So, the first one that will be TR,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 449.0,
+            "end": 450.0,
+            "text": " we will write TH in it."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 450.0,
+            "end": 452.0,
+            "text": " Now, we have put the heading."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 452.0,
+            "end": 453.0,
+            "text": " Then, we will put the data."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 453.0,
+            "end": 455.0,
+            "text": " So, we will put the TR in Table Row."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 455.0,
+            "end": 457.0,
+            "text": " Which stands for Table Data."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 457.0,
+            "end": 460.0,
+            "text": " And here, we will put these rows in all the TRs."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 460.0,
+            "end": 461.0,
+            "text": " What will happen?"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 461.0,
+            "end": 462.0,
+            "text": " Your rows will be added."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 462.0,
+            "end": 464.0,
+            "text": " So, here, let me write SAM."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 464.0,
+            "end": 466.0,
+            "text": " And this is also a programmer."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 466.0,
+            "end": 469.0,
+            "text": " And, let's assume this is Java's favorite language."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 469.0,
+            "end": 470.0,
+            "text": " So, these rows will be added."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 470.0,
+            "end": 471.0,
+            "text": " Not tables."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 471.0,
+            "end": 473.0,
+            "text": " You can see here that these rows are being added."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 473.0,
+            "end": 474.0,
+            "text": " They are being added."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 474.0,
+            "end": 477.0,
+            "text": " We will see through CSS how it can be bordered."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 477.0,
+            "end": 478.0,
+            "text": " It can be styled."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 478.0,
+            "end": 480.0,
+            "text": " But, it can be shown through default."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 480.0,
+            "end": 482.0,
+            "text": " And, yes, I know that this is the next one."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 482.0,
+            "end": 486.0,
+            "text": " But, you just need to understand that the table works like this."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 486.0,
+            "end": 488.0,
+            "text": " Now, the rows are being spanned and attributes are being added."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 488.0,
+            "end": 490.0,
+            "text": " Now, you can see here that the rows are being spanned."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 490.0,
+            "end": 493.0,
+            "text": " That is how many rows your TD will be spanned."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 493.0,
+            "end": 496.0,
+            "text": " For example, let us say that I want to write"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 496.0,
+            "end": 497.0,
+            "text": " that SAM and programmer,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 497.0,
+            "end": 498.0,
+            "text": " first, we were taking one cell."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 498.0,
+            "end": 499.0,
+            "text": " One cell was taking,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 499.0,
+            "end": 500.0,
+            "text": " SAM was taking one cell as a programmer."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 500.0,
+            "end": 503.0,
+            "text": " I want to write SAM in two cells."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 503.0,
+            "end": 506.0,
+            "text": " So, I want to write SAM as a programmer."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 506.0,
+            "end": 510.0,
+            "text": " And, I want to write that call span is equal to 2."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 510.0,
+            "end": 512.0,
+            "text": " So, call span is equal to 2 means that"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 512.0,
+            "end": 515.0,
+            "text": " SAM will take place of two columns."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 515.0,
+            "end": 516.0,
+            "text": " What does it mean?"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 516.0,
+            "end": 518.0,
+            "text": " It means that SAM will take place of two columns."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 518.0,
+            "end": 520.0,
+            "text": " That is, SAM will be shown in this way."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 520.0,
+            "end": 521.0,
+            "text": " I will show you."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 521.0,
+            "end": 523.0,
+            "text": " So, this is how it has taken place of two columns."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 523.0,
+            "end": 526.0,
+            "text": " So, the call span means that"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 526.0,
+            "end": 527.0,
+            "text": " how many columns will be spanned."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 527.0,
+            "end": 529.0,
+            "text": " By default, one column will be spanned,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 529.0,
+            "end": 531.0,
+            "text": " but sometimes, one cell will be spanned."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 531.0,
+            "end": 534.0,
+            "text": " To demonstrate this, I will explain it to you with Excel."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 534.0,
+            "end": 536.0,
+            "text": " You can understand that this table is for HTML."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 536.0,
+            "end": 539.0,
+            "text": " Sometimes, I want to span two columns of one data."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 539.0,
+            "end": 542.0,
+            "text": " So, here we use the merge cell."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 542.0,
+            "end": 544.0,
+            "text": " And here, I write SAM."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 544.0,
+            "end": 545.0,
+            "text": " In HTML, this thing is done."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 545.0,
+            "end": 547.0,
+            "text": " We use call span."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 547.0,
+            "end": 549.0,
+            "text": " Sometimes, we want to merge vertically."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 549.0,
+            "end": 551.0,
+            "text": " I mean, I want to merge these two cells."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 551.0,
+            "end": 553.0,
+            "text": " We use the row span there."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 553.0,
+            "end": 555.0,
+            "text": " And, who will we use the row span with?"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 555.0,
+            "end": 558.0,
+            "text": " We will use the row span with TD."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 558.0,
+            "end": 561.0,
+            "text": " So, we were using call span with TD."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 561.0,
+            "end": 562.0,
+            "text": " We were using the row span."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 562.0,
+            "end": 563.0,
+            "text": " So, we will use the row span."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 563.0,
+            "end": 565.0,
+            "text": " So, we will span two rows like this."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 565.0,
+            "end": 567.0,
+            "text": " So, I hope you understood this."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 567.0,
+            "end": 570.0,
+            "text": " And, when we will create tables and projects with HTML,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 570.0,
+            "end": 571.0,
+            "text": " then you will understand it better."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 571.0,
+            "end": 574.0,
+            "text": " But, I will show you the row span here quickly."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 574.0,
+            "end": 576.0,
+            "text": " So, if I write row span is equal to 2,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 576.0,
+            "end": 578.0,
+            "text": " and after that, I will write another TR here."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 578.0,
+            "end": 582.0,
+            "text": " So, you will see that this table is showing this way."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 582.0,
+            "end": 584.0,
+            "text": " Now, to explain this better,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 584.0,
+            "end": 585.0,
+            "text": " I will put a CSS style here."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 585.0,
+            "end": 586.0,
+            "text": " What I will do here?"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 586.0,
+            "end": 587.0,
+            "text": " I will add a style sheet."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 587.0,
+            "end": 589.0,
+            "text": " And, I will name this style sheet."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 589.0,
+            "end": 590.0,
+            "text": " Style.CSS."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 590.0,
+            "end": 592.0,
+            "text": " So, in style.CSS,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 592.0,
+            "end": 594.0,
+            "text": " and you don't need to understand CSS at all."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 594.0,
+            "end": 595.0,
+            "text": " I will tell you already."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 595.0,
+            "end": 597.0,
+            "text": " I will write in TD,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 597.0,
+            "end": 599.0,
+            "text": " Border 2px,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 599.0,
+            "end": 600.0,
+            "text": " Solid Black."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 600.0,
+            "end": 601.0,
+            "text": " And, I will tell you all this,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 601.0,
+            "end": 602.0,
+            "text": " how it works."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 602.0,
+            "end": 603.0,
+            "text": " But, for now, you will understand that"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 603.0,
+            "end": 605.0,
+            "text": " I have put this here to explain you."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 605.0,
+            "end": 607.0,
+            "text": " So, I said that this row"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 607.0,
+            "end": 609.0,
+            "text": " will have Harry, Programmer and JavaScript."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 609.0,
+            "end": 612.0,
+            "text": " Then, I said that the row span of this Sam,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 612.0,
+            "end": 613.0,
+            "text": " how much it will be?"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 613.0,
+            "end": 614.0,
+            "text": " I gave the row span on the work."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 614.0,
+            "end": 616.0,
+            "text": " First, I said that"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 616.0,
+            "end": 619.0,
+            "text": " the row span of my Java,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 619.0,
+            "end": 621.0,
+            "text": " how much it will take?"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 621.0,
+            "end": 622.0,
+            "text": " Obviously, it will take 2."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 622.0,
+            "end": 624.0,
+            "text": " So, here, Java will take 2 rows."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 624.0,
+            "end": 626.0,
+            "text": " So, you can see that Java took 2 rows."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 626.0,
+            "end": 628.0,
+            "text": " So, when Java took 2 rows,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 628.0,
+            "end": 630.0,
+            "text": " I mean, I don't want to write Java in the next one."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 630.0,
+            "end": 631.0,
+            "text": " Because, its row has already been created."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 631.0,
+            "end": 632.0,
+            "text": " So, I won't write Java in the next one."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 632.0,
+            "end": 634.0,
+            "text": " So, you can see that I won't write Java in the next one."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 634.0,
+            "end": 636.0,
+            "text": " I have put the call span of this one."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 636.0,
+            "end": 637.0,
+            "text": " I have put the row span of this one."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 637.0,
+            "end": 638.0,
+            "text": " So, what happened with this?"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 638.0,
+            "end": 639.0,
+            "text": " You can see that this was Harry,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 639.0,
+            "end": 640.0,
+            "text": " Programmer and JavaScript."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 640.0,
+            "end": 643.0,
+            "text": " Then, I said that the Sam,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 643.0,
+            "end": 646.0,
+            "text": " the call span of this one will take 2."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 646.0,
+            "end": 647.0,
+            "text": " That means, it will take 2 columns."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 647.0,
+            "end": 649.0,
+            "text": " This Sam will take 2 columns."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 649.0,
+            "end": 651.0,
+            "text": " And, Java will take 2 rows."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 651.0,
+            "end": 653.0,
+            "text": " So, you can see that it is exactly the same here."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 653.0,
+            "end": 655.0,
+            "text": " It took 2 rows and it took 2 columns."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 655.0,
+            "end": 658.0,
+            "text": " So, this way, the row span and call span can be used in HTML."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 658.0,
+            "end": 661.0,
+            "text": " In HTML table, we can add captions."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 661.0,
+            "end": 664.0,
+            "text": " And, to add captions, we can use this caption tag."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 664.0,
+            "end": 666.0,
+            "text": " So, I will show you that in the table,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 666.0,
+            "end": 667.0,
+            "text": " if we use caption,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 667.0,
+            "end": 670.0,
+            "text": " student details, or I will say employee details."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 670.0,
+            "end": 673.0,
+            "text": " So, your page will look something like this."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 673.0,
+            "end": 676.0,
+            "text": " You can see here that the employee details will be added here."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 676.0,
+            "end": 679.0,
+            "text": " Now, CSS can be changed to its font size."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 679.0,
+            "end": 681.0,
+            "text": " But, for now, it looks something like this."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 681.0,
+            "end": 683.0,
+            "text": " The caption is added."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 683.0,
+            "end": 685.0,
+            "text": " Employee details will look like this."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 685.0,
+            "end": 687.0,
+            "text": " Along with that, you can also add header and footer."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 687.0,
+            "end": 689.0,
+            "text": " You can add t-head and t-foot here."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 689.0,
+            "end": 693.0,
+            "text": " Like, if I add some content in t-head and t-foot,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 693.0,
+            "end": 694.0,
+            "text": " like this."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 694.0,
+            "end": 697.0,
+            "text": " If I add header and footer here,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 697.0,
+            "end": 700.0,
+            "text": " then you will get to see t-head and t-foot."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 700.0,
+            "end": 702.0,
+            "text": " You can see here that the header and footer are added."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 702.0,
+            "end": 704.0,
+            "text": " Now, I will tell you about another tag,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 704.0,
+            "end": 706.0,
+            "text": " which is called BR tag, which is called Line Break."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 706.0,
+            "end": 708.0,
+            "text": " So, after the image, there will be a line break."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 708.0,
+            "end": 709.0,
+            "text": " You can see that everything is down here."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 709.0,
+            "end": 710.0,
+            "text": " So, this is the header."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 710.0,
+            "end": 713.0,
+            "text": " And after that, I will add footer down."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 713.0,
+            "end": 714.0,
+            "text": " I will not add it here."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 714.0,
+            "end": 717.0,
+            "text": " So, I will add all my tables at the end."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 717.0,
+            "end": 718.0,
+            "text": " So, this is my table footer."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 718.0,
+            "end": 720.0,
+            "text": " Now, I can change it from CSS."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 720.0,
+            "end": 723.0,
+            "text": " Now, here, I can group my header and footer content"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 723.0,
+            "end": 726.0,
+            "text": " from t-head and t-foot."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 726.0,
+            "end": 728.0,
+            "text": " So, what will be the header of my table, which is written here,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 728.0,
+            "end": 729.0,
+            "text": " t-head."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 729.0,
+            "end": 730.0,
+            "text": " I can group it."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 730.0,
+            "end": 732.0,
+            "text": " I can put it in t-head."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 732.0,
+            "end": 735.0,
+            "text": " Along with that, the content in the table"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 735.0,
+            "end": 737.0,
+            "text": " will come in t-body."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 737.0,
+            "end": 738.0,
+            "text": " So, what will come in t-body?"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 738.0,
+            "end": 740.0,
+            "text": " Something like this, my table and content will come."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 740.0,
+            "end": 742.0,
+            "text": " Like, you can see."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 742.0,
+            "end": 744.0,
+            "text": " And after this, if I write t-foot here."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 744.0,
+            "end": 747.0,
+            "text": " And I want to add some data at the end."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 747.0,
+            "end": 749.0,
+            "text": " So, I will add one more t-head."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 749.0,
+            "end": 750.0,
+            "text": " Like, you can see."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 750.0,
+            "end": 752.0,
+            "text": " I will write it and document it."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 752.0,
+            "end": 753.0,
+            "text": " Then it will be a better format."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 753.0,
+            "end": 755.0,
+            "text": " Suppose, I want to add t-head like this."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 755.0,
+            "end": 757.0,
+            "text": " And I want to group it in t-foot."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 757.0,
+            "end": 759.0,
+            "text": " So, this is the way to group."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 759.0,
+            "end": 761.0,
+            "text": " I have put some t-hearts in t-foot."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 761.0,
+            "end": 763.0,
+            "text": " I have put some t-hearts in t-body."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 763.0,
+            "end": 764.0,
+            "text": " My main body is in t-heart."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 764.0,
+            "end": 766.0,
+            "text": " And I have put some t-hearts in t-heart."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 766.0,
+            "end": 767.0,
+            "text": " Which is my table header."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 767.0,
+            "end": 769.0,
+            "text": " And obviously, nothing will change."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 769.0,
+            "end": 770.0,
+            "text": " I have just grouped it."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 770.0,
+            "end": 771.0,
+            "text": " Here, you can see."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 771.0,
+            "end": 773.0,
+            "text": " I will write the footer here."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 773.0,
+            "end": 775.0,
+            "text": " So, you will know that this is a footer."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 775.0,
+            "end": 776.0,
+            "text": " I will write the foot here."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 776.0,
+            "end": 779.0,
+            "text": " And you can see here, the last row is foot."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 779.0,
+            "end": 781.0,
+            "text": " What is the benefit of doing this?"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 781.0,
+            "end": 784.0,
+            "text": " You can do grouping so that we can target from CSS."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 784.0,
+            "end": 786.0,
+            "text": " So, you will use this very less."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 786.0,
+            "end": 788.0,
+            "text": " But you can do grouping like this."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 788.0,
+            "end": 789.0,
+            "text": " Your full table will come here."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 789.0,
+            "end": 790.0,
+            "text": " The head content will come here."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 790.0,
+            "end": 792.0,
+            "text": " The foot content will come here."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 792.0,
+            "end": 794.0,
+            "text": " And the body content comes in between the head and foot."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 794.0,
+            "end": 797.0,
+            "text": " But you can write it here."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 797.0,
+            "end": 800.0,
+            "text": " But ideally, the head, body and then the foot comes."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 800.0,
+            "end": 802.0,
+            "text": " I hope you understood."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 802.0,
+            "end": 804.0,
+            "text": " So, that's all about HTML tables."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 804.0,
+            "end": 807.0,
+            "text": " You don't need to know more than this."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 807.0,
+            "end": 810.0,
+            "text": " And now, we will talk about the list."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 810.0,
+            "end": 812.0,
+            "text": " List is very important in HTML."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 812.0,
+            "end": 814.0,
+            "text": " Because we will use the list a lot."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 814.0,
+            "end": 816.0,
+            "text": " There are three types of lists in HTML."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 816.0,
+            "end": 819.0,
+            "text": " We have an ordered list, an unordered list and a definition list."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 819.0,
+            "end": 822.0,
+            "text": " The most used unordered and ordered list."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 822.0,
+            "end": 824.0,
+            "text": " First, let's look at the unordered list."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 824.0,
+            "end": 827.0,
+            "text": " Sometimes, we want to have an unordered data."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 827.0,
+            "end": 829.0,
+            "text": " For example, I will write UL here."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 829.0,
+            "end": 831.0,
+            "text": " So, I will write UL here."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 831.0,
+            "end": 833.0,
+            "text": " That means, that unordered list."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 833.0,
+            "end": 834.0,
+            "text": " I can write Li in this."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 834.0,
+            "end": 835.0,
+            "text": " And I can write Harry."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 835.0,
+            "end": 837.0,
+            "text": " And then I can write Rohan."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 837.0,
+            "end": 839.0,
+            "text": " And then I can write Shubham."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 839.0,
+            "end": 843.0,
+            "text": " So, when I write Harry Rohan Shubham,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 843.0,
+            "end": 845.0,
+            "text": " when I write UL, it will be like this."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 845.0,
+            "end": 847.0,
+            "text": " This is an unordered list."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 847.0,
+            "end": 849.0,
+            "text": " Look, Harry Rohan Shubham is here."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 849.0,
+            "end": 850.0,
+            "text": " There is no order of this."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 850.0,
+            "end": 851.0,
+            "text": " It has not been ordered."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 851.0,
+            "end": 853.0,
+            "text": " But if I want it to be ordered,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 853.0,
+            "end": 856.0,
+            "text": " then I can write this with the help of OL."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 856.0,
+            "end": 858.0,
+            "text": " If I make its opening, closing tag OL"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 858.0,
+            "end": 859.0,
+            "text": " and keep the rest same,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 859.0,
+            "end": 861.0,
+            "text": " then it will be ordered list."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 861.0,
+            "end": 863.0,
+            "text": " So, in this, it will be 123."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 863.0,
+            "end": 865.0,
+            "text": " You can do this 123 with ABC."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 865.0,
+            "end": 867.0,
+            "text": " You can do capital ABC."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 867.0,
+            "end": 869.0,
+            "text": " You can do Roman numbers."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 869.0,
+            "end": 871.0,
+            "text": " You can do it with CSS."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 871.0,
+            "end": 872.0,
+            "text": " You can do it in other ways."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 872.0,
+            "end": 873.0,
+            "text": " You can see here,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 873.0,
+            "end": 874.0,
+            "text": " in this image,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 874.0,
+            "end": 875.0,
+            "text": " that it is related to UL."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 875.0,
+            "end": 876.0,
+            "text": " So, it came like this."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 876.0,
+            "end": 878.0,
+            "text": " In this image, you can see,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 878.0,
+            "end": 879.0,
+            "text": " it is related to OL."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 879.0,
+            "end": 880.0,
+            "text": " So, it is 123."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 880.0,
+            "end": 881.0,
+            "text": " This is an unordered list."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 881.0,
+            "end": 883.0,
+            "text": " And this is an unordered definition list."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 883.0,
+            "end": 885.0,
+            "text": " Definition list comes in very few uses."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 885.0,
+            "end": 887.0,
+            "text": " It is a little preview."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 887.0,
+            "end": 888.0,
+            "text": " You can see here,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 888.0,
+            "end": 889.0,
+            "text": " I have put the heading first."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 889.0,
+            "end": 891.0,
+            "text": " Then I have written DL."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 891.0,
+            "end": 893.0,
+            "text": " DL means definition list."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 893.0,
+            "end": 894.0,
+            "text": " After this, DT."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 894.0,
+            "end": 895.0,
+            "text": " After this, DD."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 895.0,
+            "end": 897.0,
+            "text": " So, here, definition term is"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 897.0,
+            "end": 899.0,
+            "text": " and then definition of its definition is defined."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 899.0,
+            "end": 900.0,
+            "text": " So, it comes like this."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 900.0,
+            "end": 901.0,
+            "text": " And you can change it with CSS."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 901.0,
+            "end": 903.0,
+            "text": " It is very few uses."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 903.0,
+            "end": 905.0,
+            "text": " But, you should know about it."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 905.0,
+            "end": 906.0,
+            "text": " Interview for it."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 906.0,
+            "end": 907.0,
+            "text": " And if you are asking,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 907.0,
+            "end": 908.0,
+            "text": " what is definition list?"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 908.0,
+            "end": 910.0,
+            "text": " So, some of these codes are previewed like this."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 910.0,
+            "end": 912.0,
+            "text": " I am not writing it yet."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 912.0,
+            "end": 913.0,
+            "text": " For the sake of time,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 913.0,
+            "end": 914.0,
+            "text": " but try it out."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 914.0,
+            "end": 915.0,
+            "text": " And here,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 915.0,
+            "end": 917.0,
+            "text": " first of all, we will see the unordered list."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 917.0,
+            "end": 918.0,
+            "text": " In unordered list,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 918.0,
+            "end": 919.0,
+            "text": " I have told you,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 919.0,
+            "end": 920.0,
+            "text": " it is very simple and straightforward."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 920.0,
+            "end": 923.0,
+            "text": " You can customize its bullet points."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 923.0,
+            "end": 924.0,
+            "text": " By using type attribute."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 924.0,
+            "end": 926.0,
+            "text": " For example, if I say type is equal to"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 926.0,
+            "end": 927.0,
+            "text": " square."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 927.0,
+            "end": 930.0,
+            "text": " I am saying type is equal to"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 930.0,
+            "end": 932.0,
+            "text": " and I am writing it as square."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 932.0,
+            "end": 934.0,
+            "text": " So, in UL, type is equal to"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 934.0,
+            "end": 935.0,
+            "text": " square."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 935.0,
+            "end": 937.0,
+            "text": " So, it has appeared like a square."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 937.0,
+            "end": 939.0,
+            "text": " Similarly, in UL,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 939.0,
+            "end": 941.0,
+            "text": " I can circle the type."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 941.0,
+            "end": 942.0,
+            "text": " I can square it."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 942.0,
+            "end": 943.0,
+            "text": " I can disc it."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 943.0,
+            "end": 944.0,
+            "text": " Disc by default."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 944.0,
+            "end": 945.0,
+            "text": " That is, the bullet is visible."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 945.0,
+            "end": 946.0,
+            "text": " It is visible by default."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 946.0,
+            "end": 948.0,
+            "text": " I can square it."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 948.0,
+            "end": 949.0,
+            "text": " I can also circle it."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 949.0,
+            "end": 951.0,
+            "text": " Along with that,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 951.0,
+            "end": 953.0,
+            "text": " you can see many of the list items"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 953.0,
+            "end": 955.0,
+            "text": " and add many more list items."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 955.0,
+            "end": 957.0,
+            "text": " Now, let's see the unordered list."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 957.0,
+            "end": 959.0,
+            "text": " In the unordered list,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 959.0,
+            "end": 960.0,
+            "text": " you will write li."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 960.0,
+            "end": 961.0,
+            "text": " So, it will be like this."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 961.0,
+            "end": 962.0,
+            "text": " 1, 2, 3."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 962.0,
+            "end": 963.0,
+            "text": " But you can use it."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 963.0,
+            "end": 964.0,
+            "text": " Type is equal to i."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 964.0,
+            "end": 965.0,
+            "text": " When you use type is equal to i,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 965.0,
+            "end": 967.0,
+            "text": " you will get uppercase Roman numbers."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 967.0,
+            "end": 968.0,
+            "text": " Type is equal to small i."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 968.0,
+            "end": 970.0,
+            "text": " So, you will get lowercase Roman numbers."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 970.0,
+            "end": 971.0,
+            "text": " Type is equal to 1."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 971.0,
+            "end": 972.0,
+            "text": " It is default."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 972.0,
+            "end": 974.0,
+            "text": " You don't need to do this."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 974.0,
+            "end": 975.0,
+            "text": " If you use small,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 975.0,
+            "end": 976.0,
+            "text": " you will get alphabetical."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 976.0,
+            "end": 977.0,
+            "text": " And if you use capital,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 977.0,
+            "end": 979.0,
+            "text": " you will get uppercase alphabetical."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 979.0,
+            "end": 980.0,
+            "text": " So, let's see it."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 980.0,
+            "end": 982.0,
+            "text": " So, I will write type is equal to"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 982.0,
+            "end": 983.0,
+            "text": " capital."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 983.0,
+            "end": 984.0,
+            "text": " You see,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 984.0,
+            "end": 985.0,
+            "text": " vscode is giving us"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 985.0,
+            "end": 986.0,
+            "text": " some examples and suggestions."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 986.0,
+            "end": 988.0,
+            "text": " And it is easy for us"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 988.0,
+            "end": 990.0,
+            "text": " to see the possible values"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 990.0,
+            "end": 991.0,
+            "text": " of this."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 991.0,
+            "end": 992.0,
+            "text": " So, vscode is very useful."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 992.0,
+            "end": 993.0,
+            "text": " And many people are using"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 993.0,
+            "end": 994.0,
+            "text": " old editors,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 994.0,
+            "end": 995.0,
+            "text": " which were used before."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 995.0,
+            "end": 997.0,
+            "text": " If you know their correct plug-ins,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 997.0,
+            "end": 999.0,
+            "text": " you know that they have set up a lot."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 999.0,
+            "end": 1001.0,
+            "text": " Then, you can switch to vscode modern."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1001.0,
+            "end": 1002.0,
+            "text": " Everyone uses vscode."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1002.0,
+            "end": 1003.0,
+            "text": " You can use any"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1003.0,
+            "end": 1004.0,
+            "text": " developed zechlo,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1004.0,
+            "end": 1005.0,
+            "text": " you will see using vscode."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1005.0,
+            "end": 1006.0,
+            "text": " If you want to do it in mobile,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1006.0,
+            "end": 1007.0,
+            "text": " I recommend replete."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1007.0,
+            "end": 1009.0,
+            "text": " It is an app from replete."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1009.0,
+            "end": 1011.0,
+            "text": " And replete.com"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1011.0,
+            "end": 1013.0,
+            "text": " I would like to give a shout out here."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1013.0,
+            "end": 1014.0,
+            "text": " Because I use it a lot."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1014.0,
+            "end": 1015.0,
+            "text": " I think it is very good."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1015.0,
+            "end": 1017.0,
+            "text": " So, you can use replete.com"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1017.0,
+            "end": 1018.0,
+            "text": " in your mobile too."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1018.0,
+            "end": 1019.0,
+            "text": " If your computer power"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1019.0,
+            "end": 1020.0,
+            "text": " is not that much,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1020.0,
+            "end": 1021.0,
+            "text": " you can use it."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1021.0,
+            "end": 1022.0,
+            "text": " You will get templates in it."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1022.0,
+            "end": 1024.0,
+            "text": " We will cover it in future videos."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1024.0,
+            "end": 1026.0,
+            "text": " But I will stick it on vscode."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1026.0,
+            "end": 1027.0,
+            "text": " I hope you understood."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1027.0,
+            "end": 1028.0,
+            "text": " Here,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1028.0,
+            "end": 1029.0,
+            "text": " ordered list,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1029.0,
+            "end": 1030.0,
+            "text": " unordered list,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1030.0,
+            "end": 1031.0,
+            "text": " definition list."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1031.0,
+            "end": 1032.0,
+            "text": " Now, we have completed 5 videos."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1032.0,
+            "end": 1033.0,
+            "text": " In the Sigma Web Development series."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1033.0,
+            "end": 1035.0,
+            "text": " I want you to go to the first video"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1035.0,
+            "end": 1036.0,
+            "text": " and add your comment."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1036.0,
+            "end": 1037.0,
+            "text": " How do you feel about the course?"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1037.0,
+            "end": 1039.0,
+            "text": " I have received 5 stars from 5 stars."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1039.0,
+            "end": 1042.0,
+            "text": " You can see 5 videos of the course."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1042.0,
+            "end": 1043.0,
+            "text": " I know that"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1043.0,
+            "end": 1044.0,
+            "text": " it is going to be late."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1044.0,
+            "end": 1045.0,
+            "text": " But,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1045.0,
+            "end": 1046.0,
+            "text": " this is going to be like"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1046.0,
+            "end": 1047.0,
+            "text": " the one of the delivery writers."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1047.0,
+            "end": 1049.0,
+            "text": " People don't comment on YouTube."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1049.0,
+            "end": 1050.0,
+            "text": " But,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1050.0,
+            "end": 1051.0,
+            "text": " I still want you to comment."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1051.0,
+            "end": 1052.0,
+            "text": " You can comment below."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1052.0,
+            "end": 1054.0,
+            "text": " Tell me how it is going."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1054.0,
+            "end": 1055.0,
+            "text": " Go to the first video."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1055.0,
+            "end": 1056.0,
+            "text": " And,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1056.0,
+            "end": 1057.0,
+            "text": " write Sigma Batch OP in the comment."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1057.0,
+            "end": 1058.0,
+            "text": " You get a lot of motivation."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1058.0,
+            "end": 1060.0,
+            "text": " This is how our 2-way interaction will be."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1060.0,
+            "end": 1061.0,
+            "text": " If you keep commenting,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1061.0,
+            "end": 1062.0,
+            "text": " I will keep watching."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1062.0,
+            "end": 1063.0,
+            "text": " I like it a lot."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1063.0,
+            "end": 1064.0,
+            "text": " It feels like a 2-way interaction."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1064.0,
+            "end": 1066.0,
+            "text": " I will give the source code in the description."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1066.0,
+            "end": 1067.0,
+            "text": " Access it."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1067.0,
+            "end": 1068.0,
+            "text": " If you have a playlist,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1068.0,
+            "end": 1069.0,
+            "text": " you can access it."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1069.0,
+            "end": 1070.0,
+            "text": " Like the video."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1070.0,
+            "end": 1072.0,
+            "text": " Write down Sigma Batch OP in the comment."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1072.0,
+            "end": 1073.0,
+            "text": " And,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1073.0,
+            "end": 1074.0,
+            "text": " give your name in the comments."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1074.0,
+            "end": 1075.0,
+            "text": " Thank you so much for watching this video."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1075.0,
+            "end": 1076.0,
+            "text": " And,"
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1076.0,
+            "end": 1078.0,
+            "text": " I will see you next time."
+        },
+        {
+            "number": "5",
+            "title": "Image, Lists, and Tables in HTML",
+            "start": 1097.0,
+            "end": 1099.0,
+            "text": " Thank you."
+        }
+    ],
+    "text": " In this video, we will see how images are made, lists are made in the HTML and tables are made. So, if you like the video, I know very few people like videos on YouTube. But if you do, thanks to you, I get the motivation to bring free courses like this because of your support. So, let's start the 5th video of Sigma Web Development course on the computer screen. Let's roll the intro. So, guys, I have come to my computer screen. First, I want to tell you to bookmark GetUp.com. In fact, bookmark this repository so that you get all the code. Second thing, click on the playlist and bookmark it. Click on the star and click on the save. Now, the first thing I will tell you is about the image. What is image in HTML? So, what will we do here? We will make a folder here. In the name of video 5, we will get a new folder and video 5. You know, I will try to open with code with this. I will make it very fast because I have already told you. But if you want to see this welcome page repeatedly, then click on the show welcome page and uncheck the start-up. And you will not get to see this again and again. But what are we doing? We will make index.html, control, zoom in by mouse wheel, toggle the screencast mode so that you will know which button I am pressing and why I am pressing. Now, I will put the exclamation mark and bring the image abbreviation here. And here, I will do the view word wrap. You have to work very hard. You can see that your word wrap is closed. So, what will happen here is that the horizontal scroll bar will not come. What will I do here? I will write images here. First of all, I will write images here. And I will simply bring an image here. Now, you can bring images from the internet. I will write here. Let us bring images from here. Train key. Okay, train key images. Because we have run a lot of trains in this course. So, we will bring the train key images. Why will we bring the same image? I will do the same images. And here, in the video number 5 folder, there is a CMS file in the Sigma Web Development course. In fact, I will do one thing. I will cancel it. I will take its snippet. Because this is a CMS extension. I will go to PNG. So, I have pressed Windows, Shift and S. It is a shortcut for Snipping. If you do not know, then you will know through Sigma Web Development course. You will know that if you press Windows, Shift and S, then your Snipping tool opens in Windows. No one should know this. Tell me in the comment section. Okay. Now, what will we do? I had done Windows, Shift and S. Then, I got into talks. So, you click here and save it. The floppy description of the save here. You click here. And go to Downloads. Go to Sigma Web Development course. Save it in video number 5. Okay, saved it in image. Now, there is an IMG tag in HTML. The way you will put it, SRC and Alt are required attributes. In fact, you will not write Alt, but it is recommended. I will tell you what are these attributes. First, if you write in SRC, image.png. You can see this image here. So, image.png. And I will put it in Alt. Train Image. Okay. Now, if I show it to you by previewing it in the browser. See, it looks like this. This is our page and this is the image of the train. What happened by doing this? Alt, what we wrote, where did it go? You can say, I will tell you where it went. I put it in Alt. See, we did not show the thing in Alt. Suppose for some reason, the server cannot see any image. Okay, then what will happen? Suppose I wrote image2 by mistake. Now, image.png is not here. So, what will be the error? I will show you. So, here the Alt will be displayed. And this kind of error image will be displayed. Which will tell you that you have put the image correctly. You have done something wrong. Here, the server's URL is not there. Okay, these kind of things are shown. And there, Alt is shown. So, the user will know what is the purpose of this image. Okay, and if I come back here, you can put the Alt in the image like this. If I do not put it in Alt, then what will happen? If I do not put it in Alt, then the Alt text will not come. Nothing will happen. So, you will not want that when your server has an error, then give this image as a user. You will want something like this. The scenario is like this. The user will see you like this. The train image is written like this. Okay, I hope you understood. So, the image is straightforward. There are two more attributes of this image. The two attributes are very important. One is the width. Which is width in pixels. If I do 23, width is equal to, then you can see. In fact, I will correct the image first. I wrote image 2 by mistake. Image.png is here. So, you can see here. I have taken 23 pixels. Which is very small. So, I will do 230 pixels. You do not need to write Px in this. When we write width in CSS, then we will see that we need to write Px. Here, we write only width is equal to the number in double quotes. As you can see. Okay. So, if I bring this here, then you see that this is a small image. If I give it height, I mean, I give it height too. I said, if you keep the height of 230, then its aspect ratio will be reduced. So, it will become a little stretched. Because it has also made its width 230 and height 230. As you can see. If you want height 230 and width automatically adjusted, then you can use height attribute. Now, remove the width. So, the height of 230 will be fixed. And the width will be adjusted automatically. Now, look. The width has been adjusted automatically. And the height is taken. Now, what happens is that through CSS, width and height can be adjusted. And in the CSS section, we will see that why this width and height should be set. We should always set one thing from width and height. Such that, when our page load is there, then the image of our page will not come out completely. I will tell you in the coming videos. But, you can understand this now that these width and height attributes. I have told many people that they have heard that they have been deprecated. They should not use it now. But I say that they should use it for this purpose. Why should they do it? I will tell you in the coming videos. Where I will tell you about the core web vitals and SEO. For now, you can understand that width gives the image. Height gives the image. If someone has put one of them, then the other one automatically sets. And these values are in pixels. And you don't have to write px or pixel. You just have to write this number. And that's it. This is an attribute. Height and an SRC attribute. An alt attribute. You can also use the style attribute in this. In fact, you can use the style attribute with almost all the tags. So, this was about the image. Now, we will talk about the tables in HTML. In HTML, the table tag is very useful. I will tell you what is the table tag. You get to see the table from table tag. Now, I will copy this table from here. And when I copy this table from here, then you will see that my page will look like this. So, this table of HTML. Where is my preview page? Here it is. Look, name, Harry age 100. Now, if I put a lot of things here. Suppose I put something here. Suppose I put a name. And here I put designation. Suppose Harry's designation. Suppose I put a programmer. And let me put something else. I will use the Alt Shift bottom arrow. I will use the Alt Shift bottom arrow. And here, I want to write that favorite language. And I want to write here. Suppose JavaScript. And now, you see here that this table will be like this. Name, destination, favorite language. So, what is this? How does it work? Let me tell you. Here, look at the table tag we used. Table tag contains TR tag. Which is Table Row. What will come in this row? You will get to see this. Now, if you want to use this as a table heading. You say, this is my table row. That is, this is row. This row. Name, destination, and your favorite language is written here. What will come in this row? And what will come? What will happen? Here, you can see that it will be a heading. So, I will use TH. TH means Table Heading. And we will write that only once. So, the first one that will be TR, we will write TH in it. Now, we have put the heading. Then, we will put the data. So, we will put the TR in Table Row. Which stands for Table Data. And here, we will put these rows in all the TRs. What will happen? Your rows will be added. So, here, let me write SAM. And this is also a programmer. And, let's assume this is Java's favorite language. So, these rows will be added. Not tables. You can see here that these rows are being added. They are being added. We will see through CSS how it can be bordered. It can be styled. But, it can be shown through default. And, yes, I know that this is the next one. But, you just need to understand that the table works like this. Now, the rows are being spanned and attributes are being added. Now, you can see here that the rows are being spanned. That is how many rows your TD will be spanned. For example, let us say that I want to write that SAM and programmer, first, we were taking one cell. One cell was taking, SAM was taking one cell as a programmer. I want to write SAM in two cells. So, I want to write SAM as a programmer. And, I want to write that call span is equal to 2. So, call span is equal to 2 means that SAM will take place of two columns. What does it mean? It means that SAM will take place of two columns. That is, SAM will be shown in this way. I will show you. So, this is how it has taken place of two columns. So, the call span means that how many columns will be spanned. By default, one column will be spanned, but sometimes, one cell will be spanned. To demonstrate this, I will explain it to you with Excel. You can understand that this table is for HTML. Sometimes, I want to span two columns of one data. So, here we use the merge cell. And here, I write SAM. In HTML, this thing is done. We use call span. Sometimes, we want to merge vertically. I mean, I want to merge these two cells. We use the row span there. And, who will we use the row span with? We will use the row span with TD. So, we were using call span with TD. We were using the row span. So, we will use the row span. So, we will span two rows like this. So, I hope you understood this. And, when we will create tables and projects with HTML, then you will understand it better. But, I will show you the row span here quickly. So, if I write row span is equal to 2, and after that, I will write another TR here. So, you will see that this table is showing this way. Now, to explain this better, I will put a CSS style here. What I will do here? I will add a style sheet. And, I will name this style sheet. Style.CSS. So, in style.CSS, and you don't need to understand CSS at all. I will tell you already. I will write in TD, Border 2px, Solid Black. And, I will tell you all this, how it works. But, for now, you will understand that I have put this here to explain you. So, I said that this row will have Harry, Programmer and JavaScript. Then, I said that the row span of this Sam, how much it will be? I gave the row span on the work. First, I said that the row span of my Java, how much it will take? Obviously, it will take 2. So, here, Java will take 2 rows. So, you can see that Java took 2 rows. So, when Java took 2 rows, I mean, I don't want to write Java in the next one. Because, its row has already been created. So, I won't write Java in the next one. So, you can see that I won't write Java in the next one. I have put the call span of this one. I have put the row span of this one. So, what happened with this? You can see that this was Harry, Programmer and JavaScript. Then, I said that the Sam, the call span of this one will take 2. That means, it will take 2 columns. This Sam will take 2 columns. And, Java will take 2 rows. So, you can see that it is exactly the same here. It took 2 rows and it took 2 columns. So, this way, the row span and call span can be used in HTML. In HTML table, we can add captions. And, to add captions, we can use this caption tag. So, I will show you that in the table, if we use caption, student details, or I will say employee details. So, your page will look something like this. You can see here that the employee details will be added here. Now, CSS can be changed to its font size. But, for now, it looks something like this. The caption is added. Employee details will look like this. Along with that, you can also add header and footer. You can add t-head and t-foot here. Like, if I add some content in t-head and t-foot, like this. If I add header and footer here, then you will get to see t-head and t-foot. You can see here that the header and footer are added. Now, I will tell you about another tag, which is called BR tag, which is called Line Break. So, after the image, there will be a line break. You can see that everything is down here. So, this is the header. And after that, I will add footer down. I will not add it here. So, I will add all my tables at the end. So, this is my table footer. Now, I can change it from CSS. Now, here, I can group my header and footer content from t-head and t-foot. So, what will be the header of my table, which is written here, t-head. I can group it. I can put it in t-head. Along with that, the content in the table will come in t-body. So, what will come in t-body? Something like this, my table and content will come. Like, you can see. And after this, if I write t-foot here. And I want to add some data at the end. So, I will add one more t-head. Like, you can see. I will write it and document it. Then it will be a better format. Suppose, I want to add t-head like this. And I want to group it in t-foot. So, this is the way to group. I have put some t-hearts in t-foot. I have put some t-hearts in t-body. My main body is in t-heart. And I have put some t-hearts in t-heart. Which is my table header. And obviously, nothing will change. I have just grouped it. Here, you can see. I will write the footer here. So, you will know that this is a footer. I will write the foot here. And you can see here, the last row is foot. What is the benefit of doing this? You can do grouping so that we can target from CSS. So, you will use this very less. But you can do grouping like this. Your full table will come here. The head content will come here. The foot content will come here. And the body content comes in between the head and foot. But you can write it here. But ideally, the head, body and then the foot comes. I hope you understood. So, that's all about HTML tables. You don't need to know more than this. And now, we will talk about the list. List is very important in HTML. Because we will use the list a lot. There are three types of lists in HTML. We have an ordered list, an unordered list and a definition list. The most used unordered and ordered list. First, let's look at the unordered list. Sometimes, we want to have an unordered data. For example, I will write UL here. So, I will write UL here. That means, that unordered list. I can write Li in this. And I can write Harry. And then I can write Rohan. And then I can write Shubham. So, when I write Harry Rohan Shubham, when I write UL, it will be like this. This is an unordered list. Look, Harry Rohan Shubham is here. There is no order of this. It has not been ordered. But if I want it to be ordered, then I can write this with the help of OL. If I make its opening, closing tag OL and keep the rest same, then it will be ordered list. So, in this, it will be 123. You can do this 123 with ABC. You can do capital ABC. You can do Roman numbers. You can do it with CSS. You can do it in other ways. You can see here, in this image, that it is related to UL. So, it came like this. In this image, you can see, it is related to OL. So, it is 123. This is an unordered list. And this is an unordered definition list. Definition list comes in very few uses. It is a little preview. You can see here, I have put the heading first. Then I have written DL. DL means definition list. After this, DT. After this, DD. So, here, definition term is and then definition of its definition is defined. So, it comes like this. And you can change it with CSS. It is very few uses. But, you should know about it. Interview for it. And if you are asking, what is definition list? So, some of these codes are previewed like this. I am not writing it yet. For the sake of time, but try it out. And here, first of all, we will see the unordered list. In unordered list, I have told you, it is very simple and straightforward. You can customize its bullet points. By using type attribute. For example, if I say type is equal to square. I am saying type is equal to and I am writing it as square. So, in UL, type is equal to square. So, it has appeared like a square. Similarly, in UL, I can circle the type. I can square it. I can disc it. Disc by default. That is, the bullet is visible. It is visible by default. I can square it. I can also circle it. Along with that, you can see many of the list items and add many more list items. Now, let's see the unordered list. In the unordered list, you will write li. So, it will be like this. 1, 2, 3. But you can use it. Type is equal to i. When you use type is equal to i, you will get uppercase Roman numbers. Type is equal to small i. So, you will get lowercase Roman numbers. Type is equal to 1. It is default. You don't need to do this. If you use small, you will get alphabetical. And if you use capital, you will get uppercase alphabetical. So, let's see it. So, I will write type is equal to capital. You see, vscode is giving us some examples and suggestions. And it is easy for us to see the possible values of this. So, vscode is very useful. And many people are using old editors, which were used before. If you know their correct plug-ins, you know that they have set up a lot. Then, you can switch to vscode modern. Everyone uses vscode. You can use any developed zechlo, you will see using vscode. If you want to do it in mobile, I recommend replete. It is an app from replete. And replete.com I would like to give a shout out here. Because I use it a lot. I think it is very good. So, you can use replete.com in your mobile too. If your computer power is not that much, you can use it. You will get templates in it. We will cover it in future videos. But I will stick it on vscode. I hope you understood. Here, ordered list, unordered list, definition list. Now, we have completed 5 videos. In the Sigma Web Development series. I want you to go to the first video and add your comment. How do you feel about the course? I have received 5 stars from 5 stars. You can see 5 videos of the course. I know that it is going to be late. But, this is going to be like the one of the delivery writers. People don't comment on YouTube. But, I still want you to comment. You can comment below. Tell me how it is going. Go to the first video. And, write Sigma Batch OP in the comment. You get a lot of motivation. This is how our 2-way interaction will be. If you keep commenting, I will keep watching. I like it a lot. It feels like a 2-way interaction. I will give the source code in the description. Access it. If you have a playlist, you can access it. Like the video. Write down Sigma Batch OP in the comment. And, give your name in the comments. Thank you so much for watching this video. And, I will see you next time. Thank you."
+}

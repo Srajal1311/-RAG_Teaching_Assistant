@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+
+# Generated runtime and embedding artifacts
+embeddings.joblib
+chunk.json
+output.json
+output.txt
+prompt.txt
+response.txt

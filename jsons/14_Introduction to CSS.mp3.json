@@ -1,0 +1,1699 @@
+{
+    "chunks": [
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 0.0,
+            "end": 3.2800000000000002,
+            "text": " Guys, today's video is about to start with CSS."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 3.2800000000000002,
+            "end": 5.4,
+            "text": " We've gone far ahead in this course."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 5.4,
+            "end": 7.36,
+            "text": " We've finished the whole HTML."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 7.36,
+            "end": 10.6,
+            "text": " And out of you, people have shown a lot of enthusiasm."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 10.6,
+            "end": 13.32,
+            "text": " Don't decline your interest in this video."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 13.32,
+            "end": 18.88,
+            "text": " Like this video and write a sigma batch op in the comments section with high energy."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 18.88,
+            "end": 21.76,
+            "text": " We're maintaining such high energy throughout the course."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 21.76,
+            "end": 24.32,
+            "text": " CSS stands for Cascading Style Sheets."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 24.32,
+            "end": 29.44,
+            "text": " And we supplement HTML with some styles through Cascading Style Sheets."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 29.44,
+            "end": 33.52,
+            "text": " The HTML was never intended to create styled pages."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 33.52,
+            "end": 38.56,
+            "text": " That is, HTML's work was to create a basic website structure."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 38.56,
+            "end": 41.8,
+            "text": " And CSS takes responsibility to style the page."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 41.8,
+            "end": 45.8,
+            "text": " There are selectors in CSS who help select any element."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 45.8,
+            "end": 48.52,
+            "text": " I'll tell you in this video what a selector is."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 48.52,
+            "end": 50.24,
+            "text": " How CSS is written."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 50.24,
+            "end": 53.480000000000004,
+            "text": " In the upcoming videos, we're going to raise the bar like anything."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 53.480000000000004,
+            "end": 57.8,
+            "text": " We'll make real-world websites and such websites like Amazon,"
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 57.8,
+            "end": 59.8,
+            "text": " Flipkart, Netflix, YouTube."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 59.8,
+            "end": 62.8,
+            "text": " You'll be able to make these websites."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 62.8,
+            "end": 64.8,
+            "text": " I'm very excited."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 64.8,
+            "end": 66.47999999999999,
+            "text": " Let's go to the computer screen."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 66.47999999999999,
+            "end": 68.47999999999999,
+            "text": " Let's roll the intro."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 75.47999999999999,
+            "end": 77.47999999999999,
+            "text": " I'm in my computer screen."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 77.47999999999999,
+            "end": 79.72,
+            "text": " I'll always make a folder here."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 79.72,
+            "end": 82.72,
+            "text": " And I'll make a folder in the name of Video 14."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 82.72,
+            "end": 84.72,
+            "text": " It's really fun in this course."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 84.72,
+            "end": 88.12,
+            "text": " Because honestly speaking, I've never made this course."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 88.12,
+            "end": 91.48,
+            "text": " Now, I'll tell you about CSS first."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 91.48,
+            "end": 94.08,
+            "text": " Why would you use CSS?"
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 94.08,
+            "end": 97.48,
+            "text": " HTML was never intended to style web pages."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 97.48,
+            "end": 100.72,
+            "text": " HTML was always intended to create a skeleton."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 100.72,
+            "end": 103.92,
+            "text": " There were many tags in HTML that were deployed."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 103.92,
+            "end": 105.12,
+            "text": " Like font tag."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 105.12,
+            "end": 109.2,
+            "text": " Because HTML was responsible for creating a skeleton website."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 109.2,
+            "end": 110.32,
+            "text": " That's about it."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 110.32,
+            "end": 113.28,
+            "text": " After that, CSS was to handle the work."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 113.28,
+            "end": 116.4,
+            "text": " In this video, we'll make real-world websites."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 116.4,
+            "end": 118.84,
+            "text": " If you haven't done the playlist, you can do that too."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 118.84,
+            "end": 120.84,
+            "text": " The source code is coming here."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 120.84,
+            "end": 122.28,
+            "text": " Codewithherry.com."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 122.28,
+            "end": 126.24000000000001,
+            "text": " If you go to the notes, you can download HTML's notes."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 126.24000000000001,
+            "end": 128.4,
+            "text": " You'll get additional things to see."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 128.4,
+            "end": 130.48,
+            "text": " So, as soon as you click on PDF notes,"
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 130.48,
+            "end": 132.64,
+            "text": " you'll get HTML's PDF notes."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 132.64,
+            "end": 135.48,
+            "text": " This is written by me in my handwriting."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 135.48,
+            "end": 136.68,
+            "text": " Handwritten in notes."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 136.68,
+            "end": 138.08,
+            "text": " It's written in a lot of effort."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 138.08,
+            "end": 140.08,
+            "text": " So, you can download it."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 140.08,
+            "end": 142.08,
+            "text": " I'll put the link in the description."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 142.08,
+            "end": 146.48000000000002,
+            "text": " I had told you that HTML is the body of a car."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 146.48000000000002,
+            "end": 148.48000000000002,
+            "text": " The roof of a car is the body of a car."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 148.48000000000002,
+            "end": 151.68,
+            "text": " So, CSS is the paint, decoration, designs,"
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 151.68,
+            "end": 154.28,
+            "text": " seeds, interior, all these things."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 154.28,
+            "end": 157.28,
+            "text": " And JavaScript is Engine and internal logic."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 157.28,
+            "end": 160.48000000000002,
+            "text": " Anyway, we'll talk about Engine and internal logic later."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 160.48000000000002,
+            "end": 161.68,
+            "text": " We've completed HTML."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 161.68,
+            "end": 164.68,
+            "text": " Now, we'll talk about CSS."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 164.68,
+            "end": 167.08,
+            "text": " I'll tell you some more examples."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 167.08,
+            "end": 170.08,
+            "text": " Like, your human body has a skeleton."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 170.08,
+            "end": 172.08,
+            "text": " You can consider it as HTML."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 172.08,
+            "end": 174.08,
+            "text": " It has a skin, it has hair."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 174.08,
+            "end": 176.08,
+            "text": " You can consider it as CSS."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 176.08,
+            "end": 180.08,
+            "text": " And the brain, nerves, neurons,"
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 180.08,
+            "end": 182.08,
+            "text": " they all constitute JavaScript."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 182.08,
+            "end": 185.08,
+            "text": " I hope this is clear to you."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 185.08,
+            "end": 188.08,
+            "text": " So, HTML was never intended to style websites."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 188.08,
+            "end": 190.08,
+            "text": " This is what CSS took responsibility for."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 190.08,
+            "end": 192.08,
+            "text": " CSS said, HTML is enough for you."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 192.08,
+            "end": 193.08,
+            "text": " Now, I'm here."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 193.08,
+            "end": 196.08,
+            "text": " And I'll help you in styling."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 196.08,
+            "end": 199.08,
+            "text": " So, CSS took responsibility for styling pages."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 199.08,
+            "end": 201.08,
+            "text": " So, download the HTML notes."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 201.08,
+            "end": 203.08,
+            "text": " Anyway, spoiler alert."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 203.08,
+            "end": 205.08,
+            "text": " CSS notes are also very important."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 205.08,
+            "end": 207.08,
+            "text": " But listen to me first."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 207.08,
+            "end": 209.08,
+            "text": " I've already given you the spoiler."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 209.08,
+            "end": 211.08,
+            "text": " But don't download it now."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 211.08,
+            "end": 213.08,
+            "text": " I've taken a lot of time and effort to do this."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 213.08,
+            "end": 216.08,
+            "text": " So, there are many things to be found."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 216.08,
+            "end": 219.08,
+            "text": " And I've never made a course of this level."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 219.08,
+            "end": 220.08,
+            "text": " This is the whole thing."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 220.08,
+            "end": 223.08,
+            "text": " So, if I click Shift and open with code,"
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 223.08,
+            "end": 227.08,
+            "text": " then this video 14 folder is opened in my VS code."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 227.08,
+            "end": 230.08,
+            "text": " Now, I've made an HTML file."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 230.08,
+            "end": 232.08,
+            "text": " And I've marked the exclamation mark."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 232.08,
+            "end": 234.08,
+            "text": " And I've made a boilerplate code."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 234.08,
+            "end": 237.08,
+            "text": " As we were doing our HTML course."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 237.08,
+            "end": 240.08,
+            "text": " We can do it like HTML videos."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 240.08,
+            "end": 242.08,
+            "text": " And I'll write CSS in the title."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 242.08,
+            "end": 244.08,
+            "text": " And consider it as a div."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 244.08,
+            "end": 245.08,
+            "text": " And write it in it."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 245.08,
+            "end": 247.08,
+            "text": " Hey, I am Harry."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 247.08,
+            "end": 251.08,
+            "text": " And today, I am in CSS mode."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 251.08,
+            "end": 252.08,
+            "text": " Okay, I've written it."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 252.08,
+            "end": 253.08,
+            "text": " And I'll preview it."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 253.08,
+            "end": 255.08,
+            "text": " So, as soon as I click on preview,"
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 255.08,
+            "end": 256.08000000000004,
+            "text": " you can see, hey, I am Harry."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 256.08000000000004,
+            "end": 258.08000000000004,
+            "text": " And today, I am in CSS mode."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 258.08000000000004,
+            "end": 259.08000000000004,
+            "text": " So, what is CSS?"
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 259.08000000000004,
+            "end": 263.08000000000004,
+            "text": " You can add CSS by using style tag."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 263.08000000000004,
+            "end": 265.08000000000004,
+            "text": " There are two other ways."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 265.08000000000004,
+            "end": 267.08000000000004,
+            "text": " I'll tell you in the upcoming videos."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 267.08000000000004,
+            "end": 268.08000000000004,
+            "text": " I'll tell you a lot of things."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 268.08000000000004,
+            "end": 271.08000000000004,
+            "text": " If I say, look,"
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 271.08000000000004,
+            "end": 273.08000000000004,
+            "text": " the div is,"
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 273.08000000000004,
+            "end": 276.08000000000004,
+            "text": " color it red."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 276.08000000000004,
+            "end": 280.08000000000004,
+            "text": " I said, color it red."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 280.08000000000004,
+            "end": 282.08000000000004,
+            "text": " So, in this div,"
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 282.08,
+            "end": 283.08,
+            "text": " this is the selector."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 283.08,
+            "end": 285.08,
+            "text": " And this is our declaration."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 285.08,
+            "end": 287.08,
+            "text": " So, selector and declaration."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 287.08,
+            "end": 288.08,
+            "text": " The selector is the div."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 288.08,
+            "end": 290.08,
+            "text": " That is, all the divs of this page."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 290.08,
+            "end": 291.08,
+            "text": " The color of the divs."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 291.08,
+            "end": 292.08,
+            "text": " Which is our key."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 292.08,
+            "end": 293.08,
+            "text": " This is our value."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 293.08,
+            "end": 294.08,
+            "text": " This is our property."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 294.08,
+            "end": 295.08,
+            "text": " This is the value of that property."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 295.08,
+            "end": 297.08,
+            "text": " Red the color."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 297.08,
+            "end": 299.08,
+            "text": " So, this is our declaration."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 299.08,
+            "end": 301.08,
+            "text": " And this is our selector."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 301.08,
+            "end": 302.08,
+            "text": " I hope you understood."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 302.08,
+            "end": 304.08,
+            "text": " So, here, I'll show you the page."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 304.08,
+            "end": 305.08,
+            "text": " So, look at its color."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 305.08,
+            "end": 306.08,
+            "text": " What is red?"
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 306.08,
+            "end": 308.08,
+            "text": " Because I said, whatever is the div in this page,"
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 308.08,
+            "end": 309.08,
+            "text": " color it red."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 309.08,
+            "end": 310.08,
+            "text": " Okay."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 310.08,
+            "end": 312.08,
+            "text": " So, if I make another div here."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 312.08,
+            "end": 314.08,
+            "text": " And write, I am good."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 314.08,
+            "end": 316.08,
+            "text": " So, that I am good color will be ready."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 316.08,
+            "end": 317.08,
+            "text": " As you can see."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 317.08,
+            "end": 320.08,
+            "text": " And if I put another declaration in it."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 320.08,
+            "end": 322.08,
+            "text": " And I write, background yellow."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 322.08,
+            "end": 325.08,
+            "text": " So, here, its background is yellow."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 325.08,
+            "end": 327.08,
+            "text": " Its background is also yellow."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 327.08,
+            "end": 329.08,
+            "text": " Whatever matches this selector,"
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 329.08,
+            "end": 331.08,
+            "text": " that element's background will be yellow."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 331.08,
+            "end": 333.08,
+            "text": " Like, look here."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 333.08,
+            "end": 334.08,
+            "text": " I said, div."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 334.08,
+            "end": 336.08,
+            "text": " And here, this was the div."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 336.08,
+            "end": 337.08,
+            "text": " And here, this was the div."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 337.08,
+            "end": 338.08,
+            "text": " If I make a span here."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 338.08,
+            "end": 341.08,
+            "text": " And I write, I am also good."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 341.08,
+            "end": 342.08,
+            "text": " Okay."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 342.08,
+            "end": 343.08,
+            "text": " So, what will happen?"
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 343.08,
+            "end": 344.08,
+            "text": " So, will this also be red?"
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 344.08,
+            "end": 345.08,
+            "text": " No."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 345.08,
+            "end": 346.08,
+            "text": " Its color won't be red."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 346.08,
+            "end": 350.08,
+            "text": " Because this selector and these declarations"
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 350.08,
+            "end": 352.08,
+            "text": " are not applicable on these elements."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 352.08,
+            "end": 353.08,
+            "text": " Okay."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 353.08,
+            "end": 354.08,
+            "text": " Any element which is not div."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 354.08,
+            "end": 355.08,
+            "text": " Okay."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 355.08,
+            "end": 357.08,
+            "text": " If I put a paragraph here."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 357.08,
+            "end": 359.08,
+            "text": " And here, I put loram 435."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 359.08,
+            "end": 360.08,
+            "text": " Oops."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 360.08,
+            "end": 362.08,
+            "text": " I think 435 is too much."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 362.08,
+            "end": 363.08,
+            "text": " 43 is enough."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 363.08,
+            "end": 364.08,
+            "text": " Okay."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 364.08,
+            "end": 365.08,
+            "text": " So, here, I put a very big loram."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 365.08,
+            "end": 367.08,
+            "text": " Because it will make our page very big."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 367.08,
+            "end": 371.08,
+            "text": " And here, this declaration was not applicable."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 371.08,
+            "end": 373.08,
+            "text": " It was not applicable in this too."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 373.08,
+            "end": 374.08,
+            "text": " I just said div."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 374.08,
+            "end": 378.08,
+            "text": " So, all these conditions applied in div."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 378.08,
+            "end": 382.08,
+            "text": " Now, here, you can select multiple elements by putting comma."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 382.08,
+            "end": 383.08,
+            "text": " I can say, divorcepan."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 383.08,
+            "end": 384.08,
+            "text": " Do this in both."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 384.08,
+            "end": 385.08,
+            "text": " So, divorcepan."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 385.08,
+            "end": 386.08,
+            "text": " Both will be red."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 386.08,
+            "end": 388.08,
+            "text": " And here, background color will be yellow."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 388.08,
+            "end": 390.08,
+            "text": " And divorcepan is my selector."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 390.08,
+            "end": 394.08,
+            "text": " So, I have applied these declarations in multiple selector."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 394.08,
+            "end": 395.08,
+            "text": " This is property."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 395.08,
+            "end": 396.08,
+            "text": " Background color is a property."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 396.08,
+            "end": 397.08,
+            "text": " Its value is yellow."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 397.08,
+            "end": 398.08,
+            "text": " The color is a property."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 398.08,
+            "end": 399.08,
+            "text": " Its value is red."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 399.08,
+            "end": 400.08,
+            "text": " Okay."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 400.08,
+            "end": 402.08,
+            "text": " Here, you can see."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 402.08,
+            "end": 404.08,
+            "text": " Wherever there is div."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 404.08,
+            "end": 405.08,
+            "text": " Wherever there is span."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 405.08,
+            "end": 407.08,
+            "text": " This thing will be applied there."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 407.08,
+            "end": 410.08,
+            "text": " And that's pretty much how CSS works."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 410.08,
+            "end": 411.08,
+            "text": " That's it."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 411.08,
+            "end": 414.08,
+            "text": " Now, what we are learning in the coming videos."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 414.08,
+            "end": 416.08,
+            "text": " This is from property."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 416.08,
+            "end": 418.08,
+            "text": " And this is from selector."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 418.08,
+            "end": 421.08,
+            "text": " I will tell you about different selectors."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 421.08,
+            "end": 422.08,
+            "text": " That's about it."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 422.08,
+            "end": 424.08,
+            "text": " It's as simple as that."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 424.08,
+            "end": 427.08,
+            "text": " And using these selectors, we can make a website like Amazon."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 427.08,
+            "end": 429.08,
+            "text": " We can make a website like Flipkart."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 429.08,
+            "end": 431.08,
+            "text": " We can make a website like Facebook."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 431.08,
+            "end": 433.08,
+            "text": " And an Instagram-like website."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 433.08,
+            "end": 435.08,
+            "text": " We can make all of these."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 435.08,
+            "end": 438.08,
+            "text": " And nowadays, there are such technologies in the market."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 438.08,
+            "end": 442.08,
+            "text": " You can make mobile apps by coding like this."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 442.08,
+            "end": 444.08,
+            "text": " We will explore all of these things."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 444.08,
+            "end": 447.08,
+            "text": " It will be a very extensive course."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 447.08,
+            "end": 448.08,
+            "text": " It will be fun."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 448.08,
+            "end": 450.08,
+            "text": " We will be touching so many things."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 450.08,
+            "end": 454.08,
+            "text": " I gave you guys an exercise in video number 12."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 454.08,
+            "end": 456.08,
+            "text": " If you haven't posted your answer,"
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 456.08,
+            "end": 458.08,
+            "text": " you must quickly post your answer."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 458.08,
+            "end": 460.08,
+            "text": " Because I will give you a shout out."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 460.08,
+            "end": 462.08,
+            "text": " In the comment section, you will post your answer."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 462.08,
+            "end": 464.08,
+            "text": " Make sure that you go to video 12."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 464.08,
+            "end": 467.08,
+            "text": " Solve the pure HTML, player exercises."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 467.08,
+            "end": 469.08,
+            "text": " Because there will be two interactions."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 469.08,
+            "end": 470.08,
+            "text": " It will be fun."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 470.08,
+            "end": 473.08,
+            "text": " I will give you a shout out from both the sides."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 473.08,
+            "end": 475.08,
+            "text": " You will solve it."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 475.08,
+            "end": 477.08,
+            "text": " So, do solve it."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 477.08,
+            "end": 479.08,
+            "text": " I want to tell you about the replete."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 479.08,
+            "end": 481.08,
+            "text": " Many people say that we don't have a laptop."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 481.08,
+            "end": 483.08,
+            "text": " Many people have problems."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 483.08,
+            "end": 485.08,
+            "text": " So, replete is an amazing platform."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 485.08,
+            "end": 487.08,
+            "text": " You can try it out."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 487.08,
+            "end": 489.08,
+            "text": " You just have to sign up here."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 489.08,
+            "end": 492.08,
+            "text": " And you will be able to write HTML, CSN, JavaScript here."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 492.08,
+            "end": 494.08,
+            "text": " And it works very well."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 494.08,
+            "end": 497.08,
+            "text": " I have used it for my production and great projects."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 497.08,
+            "end": 501.08,
+            "text": " And I have made a lot of videos on replete on this channel."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 501.08,
+            "end": 504.08,
+            "text": " So, we have done 100 days of code in the whole replete."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 504.08,
+            "end": 505.08,
+            "text": " So, you can use it."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 505.08,
+            "end": 507.08,
+            "text": " If you don't have a laptop, you can use it in your phone."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 507.08,
+            "end": 508.08,
+            "text": " You can use it."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 508.08,
+            "end": 509.08,
+            "text": " It will be a great experience."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 509.08,
+            "end": 511.08,
+            "text": " So, write in the comment section below."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 511.08,
+            "end": 513.0799999999999,
+            "text": " Tell me if it is fun or not."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 513.0799999999999,
+            "end": 516.0799999999999,
+            "text": " Because I want everyone to comment in the comment section."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 516.0799999999999,
+            "end": 518.0799999999999,
+            "text": " That it is fun."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 518.0799999999999,
+            "end": 520.0799999999999,
+            "text": " Do access this playlist."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 520.0799999999999,
+            "end": 522.0799999999999,
+            "text": " Access the source code."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 522.0799999999999,
+            "end": 524.0799999999999,
+            "text": " I have updated the source code of all the videos."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 524.0799999999999,
+            "end": 526.0799999999999,
+            "text": " And name the land of both the villages."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 526.0799999999999,
+            "end": 528.0799999999999,
+            "text": " That's all for now."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 528.0799999999999,
+            "end": 530.0799999999999,
+            "text": " Thank you so much for watching this video."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 530.0799999999999,
+            "end": 532.0799999999999,
+            "text": " And I will see you next time."
+        },
+        {
+            "number": "14",
+            "title": "Introduction to CSS",
+            "start": 537.08,
+            "end": 539.08,
+            "text": " Bye."
+        }
+    ],
+    "text": " Guys, today's video is about to start with CSS. We've gone far ahead in this course. We've finished the whole HTML. And out of you, people have shown a lot of enthusiasm. Don't decline your interest in this video. Like this video and write a sigma batch op in the comments section with high energy. We're maintaining such high energy throughout the course. CSS stands for Cascading Style Sheets. And we supplement HTML with some styles through Cascading Style Sheets. The HTML was never intended to create styled pages. That is, HTML's work was to create a basic website structure. And CSS takes responsibility to style the page. There are selectors in CSS who help select any element. I'll tell you in this video what a selector is. How CSS is written. In the upcoming videos, we're going to raise the bar like anything. We'll make real-world websites and such websites like Amazon, Flipkart, Netflix, YouTube. You'll be able to make these websites. I'm very excited. Let's go to the computer screen. Let's roll the intro. I'm in my computer screen. I'll always make a folder here. And I'll make a folder in the name of Video 14. It's really fun in this course. Because honestly speaking, I've never made this course. Now, I'll tell you about CSS first. Why would you use CSS? HTML was never intended to style web pages. HTML was always intended to create a skeleton. There were many tags in HTML that were deployed. Like font tag. Because HTML was responsible for creating a skeleton website. That's about it. After that, CSS was to handle the work. In this video, we'll make real-world websites. If you haven't done the playlist, you can do that too. The source code is coming here. Codewithherry.com. If you go to the notes, you can download HTML's notes. You'll get additional things to see. So, as soon as you click on PDF notes, you'll get HTML's PDF notes. This is written by me in my handwriting. Handwritten in notes. It's written in a lot of effort. So, you can download it. I'll put the link in the description. I had told you that HTML is the body of a car. The roof of a car is the body of a car. So, CSS is the paint, decoration, designs, seeds, interior, all these things. And JavaScript is Engine and internal logic. Anyway, we'll talk about Engine and internal logic later. We've completed HTML. Now, we'll talk about CSS. I'll tell you some more examples. Like, your human body has a skeleton. You can consider it as HTML. It has a skin, it has hair. You can consider it as CSS. And the brain, nerves, neurons, they all constitute JavaScript. I hope this is clear to you. So, HTML was never intended to style websites. This is what CSS took responsibility for. CSS said, HTML is enough for you. Now, I'm here. And I'll help you in styling. So, CSS took responsibility for styling pages. So, download the HTML notes. Anyway, spoiler alert. CSS notes are also very important. But listen to me first. I've already given you the spoiler. But don't download it now. I've taken a lot of time and effort to do this. So, there are many things to be found. And I've never made a course of this level. This is the whole thing. So, if I click Shift and open with code, then this video 14 folder is opened in my VS code. Now, I've made an HTML file. And I've marked the exclamation mark. And I've made a boilerplate code. As we were doing our HTML course. We can do it like HTML videos. And I'll write CSS in the title. And consider it as a div. And write it in it. Hey, I am Harry. And today, I am in CSS mode. Okay, I've written it. And I'll preview it. So, as soon as I click on preview, you can see, hey, I am Harry. And today, I am in CSS mode. So, what is CSS? You can add CSS by using style tag. There are two other ways. I'll tell you in the upcoming videos. I'll tell you a lot of things. If I say, look, the div is, color it red. I said, color it red. So, in this div, this is the selector. And this is our declaration. So, selector and declaration. The selector is the div. That is, all the divs of this page. The color of the divs. Which is our key. This is our value. This is our property. This is the value of that property. Red the color. So, this is our declaration. And this is our selector. I hope you understood. So, here, I'll show you the page. So, look at its color. What is red? Because I said, whatever is the div in this page, color it red. Okay. So, if I make another div here. And write, I am good. So, that I am good color will be ready. As you can see. And if I put another declaration in it. And I write, background yellow. So, here, its background is yellow. Its background is also yellow. Whatever matches this selector, that element's background will be yellow. Like, look here. I said, div. And here, this was the div. And here, this was the div. If I make a span here. And I write, I am also good. Okay. So, what will happen? So, will this also be red? No. Its color won't be red. Because this selector and these declarations are not applicable on these elements. Okay. Any element which is not div. Okay. If I put a paragraph here. And here, I put loram 435. Oops. I think 435 is too much. 43 is enough. Okay. So, here, I put a very big loram. Because it will make our page very big. And here, this declaration was not applicable. It was not applicable in this too. I just said div. So, all these conditions applied in div. Now, here, you can select multiple elements by putting comma. I can say, divorcepan. Do this in both. So, divorcepan. Both will be red. And here, background color will be yellow. And divorcepan is my selector. So, I have applied these declarations in multiple selector. This is property. Background color is a property. Its value is yellow. The color is a property. Its value is red. Okay. Here, you can see. Wherever there is div. Wherever there is span. This thing will be applied there. And that's pretty much how CSS works. That's it. Now, what we are learning in the coming videos. This is from property. And this is from selector. I will tell you about different selectors. That's about it. It's as simple as that. And using these selectors, we can make a website like Amazon. We can make a website like Flipkart. We can make a website like Facebook. And an Instagram-like website. We can make all of these. And nowadays, there are such technologies in the market. You can make mobile apps by coding like this. We will explore all of these things. It will be a very extensive course. It will be fun. We will be touching so many things. I gave you guys an exercise in video number 12. If you haven't posted your answer, you must quickly post your answer. Because I will give you a shout out. In the comment section, you will post your answer. Make sure that you go to video 12. Solve the pure HTML, player exercises. Because there will be two interactions. It will be fun. I will give you a shout out from both the sides. You will solve it. So, do solve it. I want to tell you about the replete. Many people say that we don't have a laptop. Many people have problems. So, replete is an amazing platform. You can try it out. You just have to sign up here. And you will be able to write HTML, CSN, JavaScript here. And it works very well. I have used it for my production and great projects. And I have made a lot of videos on replete on this channel. So, we have done 100 days of code in the whole replete. So, you can use it. If you don't have a laptop, you can use it in your phone. You can use it. It will be a great experience. So, write in the comment section below. Tell me if it is fun or not. Because I want everyone to comment in the comment section. That it is fun. Do access this playlist. Access the source code. I have updated the source code of all the videos. And name the land of both the villages. That's all for now. Thank you so much for watching this video. And I will see you next time. Bye."
+}

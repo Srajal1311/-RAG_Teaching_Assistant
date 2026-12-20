@@ -1,0 +1,502 @@
+{
+    "chunks": [
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 0.0,
+            "end": 2.7600000000000002,
+            "text": " Guys, in today's video, I will give you guys an exercise"
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 2.7600000000000002,
+            "end": 4.76,
+            "text": " and Jojo will solve this exercise."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 4.76,
+            "end": 6.6000000000000005,
+            "text": " I will also give a shout out to all of you."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 6.6000000000000005,
+            "end": 8.76,
+            "text": " So write in the comment section,"
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 8.76,
+            "end": 12.26,
+            "text": " if you accept this challenge,"
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 12.26,
+            "end": 15.36,
+            "text": " I will give you a question and you will have to solve it."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 15.36,
+            "end": 21.1,
+            "text": " And it will be a basis for all the concepts we have studied in the Sigma Web Development course."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 21.1,
+            "end": 24.1,
+            "text": " So I am very excited to give you a question."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 24.1,
+            "end": 26.0,
+            "text": " I hope you are equally excited."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 26.0,
+            "end": 27.400000000000002,
+            "text": " Let's roll the intro."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 30.0,
+            "end": 36.5,
+            "text": " Music"
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 36.5,
+            "end": 39.0,
+            "text": " So guys, you can see in your computer screen,"
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 39.0,
+            "end": 41.0,
+            "text": " if you haven't accessed the playlist yet,"
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 41.0,
+            "end": 45.0,
+            "text": " then click here and click on this playlist and click on Save."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 45.0,
+            "end": 47.0,
+            "text": " And if you haven't accessed the code,"
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 47.0,
+            "end": 49.5,
+            "text": " then all the data of the GitHub is updated to video 11."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 49.5,
+            "end": 52.0,
+            "text": " And I will keep updating as the videos will continue."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 52.0,
+            "end": 56.0,
+            "text": " Now, I will make a folder for the question I want to give you."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 56.0,
+            "end": 59.0,
+            "text": " I will definitely name the folder as Video 12."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 59.0,
+            "end": 61.0,
+            "text": " I will try to click Shift and open with code."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 61.0,
+            "end": 63.0,
+            "text": " And you will accept this challenge."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 63.0,
+            "end": 65.0,
+            "text": " If you accept it, I will feel good."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 65.0,
+            "end": 67.0,
+            "text": " What you do here is,"
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 67.0,
+            "end": 72.0,
+            "text": " I will make an index.html here and I will give you a question."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 72.0,
+            "end": 79.0,
+            "text": " So the question is, you are given 12 video files."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 79.0,
+            "end": 83.0,
+            "text": " 12 files, 6 audio and 6 video."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 83.0,
+            "end": 86.0,
+            "text": " And 6 video."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 86.0,
+            "end": 91.0,
+            "text": " Design a website using HTML only."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 91.0,
+            "end": 96.0,
+            "text": " And which shows these 12 files."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 96.0,
+            "end": 100.0,
+            "text": " Okay, I will do a little toggle word wrap here so that you can see."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 100.0,
+            "end": 102.0,
+            "text": " Word wrap."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 102.0,
+            "end": 104.0,
+            "text": " So what you have to do is, you are given 12 files."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 104.0,
+            "end": 106.0,
+            "text": " And what is the name of those files?"
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 106.0,
+            "end": 108.0,
+            "text": " 1.mp3, 2.mp3."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 108.0,
+            "end": 111.0,
+            "text": " So I will tell you what is the name of those files?"
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 111.0,
+            "end": 113.0,
+            "text": " 1.mp3, 2.mp3."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 113.0,
+            "end": 116.0,
+            "text": " All the way till 6.mp3."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 116.0,
+            "end": 117.0,
+            "text": " So these are your files."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 117.0,
+            "end": 121.0,
+            "text": " Then you have 1.mp4, 2.mp4."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 121.0,
+            "end": 124.0,
+            "text": " All the way till 6.mp4."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 124.0,
+            "end": 126.0,
+            "text": " Okay, these are your files."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 126.0,
+            "end": 130.0,
+            "text": " So these 12 files, you have to show by preview."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 130.0,
+            "end": 132.0,
+            "text": " So I hope this will be done."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 132.0,
+            "end": 134.0,
+            "text": " It is a very simple question."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 134.0,
+            "end": 137.0,
+            "text": " And you all must quickly comment and write the challenge accepted."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 137.0,
+            "end": 139.0,
+            "text": " Because if you accept this challenge,"
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 139.0,
+            "end": 141.0,
+            "text": " then you can write the challenge accepted in the first instance."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 141.0,
+            "end": 145.0,
+            "text": " And whoever gives me the code, I will give a shout out."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 145.0,
+            "end": 147.0,
+            "text": " The challenge accepted will be given."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 147.0,
+            "end": 149.0,
+            "text": " You will get a shout out for sure."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 149.0,
+            "end": 151.0,
+            "text": " And in the comment section, you all must definitely tell me."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 151.0,
+            "end": 153.0,
+            "text": " So I hope you will complete this."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 153.0,
+            "end": 155.0,
+            "text": " And it is a very simple question."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 155.0,
+            "end": 158.0,
+            "text": " I know that many people will also say that it is very simple."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 158.0,
+            "end": 165.0,
+            "text": " One more thing I will hope from you all is that you all try to use the concept that I have told you."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 165.0,
+            "end": 167.0,
+            "text": " To solve this question."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 167.0,
+            "end": 169.0,
+            "text": " So this was the question of today."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 169.0,
+            "end": 171.0,
+            "text": " And I hope you all enjoyed it."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 171.0,
+            "end": 174.0,
+            "text": " I will select it and forward slash it."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 174.0,
+            "end": 176.0,
+            "text": " And what is the use of doing it?"
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 176.0,
+            "end": 178.0,
+            "text": " That you can comment or uncomment."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 178.0,
+            "end": 181.0,
+            "text": " So if I press control forward slash, then it will be uncommented."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 181.0,
+            "end": 184.0,
+            "text": " And if I press control forward slash again, then it will be commented."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 184.0,
+            "end": 186.0,
+            "text": " So you have to complete this website."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 186.0,
+            "end": 188.0,
+            "text": " It is a very simple problem."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 188.0,
+            "end": 190.0,
+            "text": " It is a straight forward problem."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 190.0,
+            "end": 192.0,
+            "text": " Everyone must solve it."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 192.0,
+            "end": 194.0,
+            "text": " So that's all for now."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 194.0,
+            "end": 196.0,
+            "text": " Thank you so much for watching this video."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 196.0,
+            "end": 198.0,
+            "text": " And I will see you next time."
+        },
+        {
+            "number": "12",
+            "title": "Exercise 1 - Pure HTML Media Player",
+            "start": 199.0,
+            "end": 221.0,
+            "text": " Music"
+        }
+    ],
+    "text": " Guys, in today's video, I will give you guys an exercise and Jojo will solve this exercise. I will also give a shout out to all of you. So write in the comment section, if you accept this challenge, I will give you a question and you will have to solve it. And it will be a basis for all the concepts we have studied in the Sigma Web Development course. So I am very excited to give you a question. I hope you are equally excited. Let's roll the intro. Music So guys, you can see in your computer screen, if you haven't accessed the playlist yet, then click here and click on this playlist and click on Save. And if you haven't accessed the code, then all the data of the GitHub is updated to video 11. And I will keep updating as the videos will continue. Now, I will make a folder for the question I want to give you. I will definitely name the folder as Video 12. I will try to click Shift and open with code. And you will accept this challenge. If you accept it, I will feel good. What you do here is, I will make an index.html here and I will give you a question. So the question is, you are given 12 video files. 12 files, 6 audio and 6 video. And 6 video. Design a website using HTML only. And which shows these 12 files. Okay, I will do a little toggle word wrap here so that you can see. Word wrap. So what you have to do is, you are given 12 files. And what is the name of those files? 1.mp3, 2.mp3. So I will tell you what is the name of those files? 1.mp3, 2.mp3. All the way till 6.mp3. So these are your files. Then you have 1.mp4, 2.mp4. All the way till 6.mp4. Okay, these are your files. So these 12 files, you have to show by preview. So I hope this will be done. It is a very simple question. And you all must quickly comment and write the challenge accepted. Because if you accept this challenge, then you can write the challenge accepted in the first instance. And whoever gives me the code, I will give a shout out. The challenge accepted will be given. You will get a shout out for sure. And in the comment section, you all must definitely tell me. So I hope you will complete this. And it is a very simple question. I know that many people will also say that it is very simple. One more thing I will hope from you all is that you all try to use the concept that I have told you. To solve this question. So this was the question of today. And I hope you all enjoyed it. I will select it and forward slash it. And what is the use of doing it? That you can comment or uncomment. So if I press control forward slash, then it will be uncommented. And if I press control forward slash again, then it will be commented. So you have to complete this website. It is a very simple problem. It is a straight forward problem. Everyone must solve it. So that's all for now. Thank you so much for watching this video. And I will see you next time. Music"
+}
